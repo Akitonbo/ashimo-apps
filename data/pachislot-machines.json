@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "machines": [
 {"id": "s0001", "name": "L ULTRAMAN", "kind": "slot", "maker": "オッケー.", "released": ""},
 {"id": "s0002", "name": "L ウルトラマンティガ", "kind": "slot", "maker": "オッケー.", "released": ""},
@@ -984,6 +984,7 @@
 {"id": "s0378", "name": "L アサルトリリィ", "kind": "slot", "maker": "スパイキー", "released": "2026-12", "date": "2026-12-07"},
 {"id": "p0603", "name": "e/P大海物語5スペシャル 2027 EDITION", "kind": "pachi", "maker": "三洋物産", "released": "2026-12", "date": "2026-12-07"},
 {"id": "p0604", "name": "e転生王女と天才令嬢の魔法革命", "kind": "pachi", "maker": "平和", "released": ""},
-{"id": "s0379", "name": "Lでか島唄", "kind": "slot", "maker": "平和", "released": ""}
+{"id": "s0379", "name": "Lでか島唄", "kind": "slot", "maker": "平和", "released": ""},
+{"id": "s0380", "name": "スマスロ 鬼武者 一閃", "kind": "slot", "maker": "エンターライズ", "released": "2027-04"}
 ]
 }
